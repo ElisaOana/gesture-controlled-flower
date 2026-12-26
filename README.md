@@ -2,6 +2,8 @@
 
 A robotic flower that opens when a hand moves within 20 cm of an ultrasonic sensor. A servo moves the petals gradually over about three seconds. The flower closes when the hand moves away or the sensor receives no echo.
 
+![A hand triggers the flower to open and close](./flower.gif)
+
 ## Hardware
 
 | Component | Arduino Uno pin |
@@ -20,3 +22,4 @@ Use a supply rated for the servo and connect its ground to the Arduino ground.
 4. Upload the sketch and test with your hand at 10 cm and 30 cm.
 
 The sketch checks distance again after each movement finishes. The sensor timeout is 30 ms.
+
